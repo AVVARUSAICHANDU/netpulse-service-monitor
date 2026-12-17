@@ -1,0 +1,9 @@
+services:
+  netpulse:
+    build: .
+    ports:
+      - "8001:8001"
+    environment:
+      - NETPULSE_DB_PATH=/app/data/netpulse.db
+    volumes:
+      - ./data:/app/data
